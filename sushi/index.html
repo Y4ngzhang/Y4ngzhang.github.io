@@ -184,9 +184,8 @@ header button:hover,footer button:hover{background:transparent}
 #spinEgg:focus:not(:focus-visible){outline:none}
 #spinEgg svg{height:min(46dvh,350px)}
 #hatch svg{width:100%}
-#thief svg{position:absolute;pointer-events:none;width:clamp(36px,11vw,51px);top:50%;right:100%;transform:translateY(-50%);animation:glimmer 1.6s ease-in-out infinite}
-#thief svg:last-child{left:100%;scale:-1 1;animation-delay:-.8s}
-@keyframes glimmer{0%,100%{transform:translateY(-50%) scale(.83) rotate(-5deg);opacity:.65}50%{transform:translateY(-50%) scale(1.06) rotate(4deg);opacity:1}}
+#thief svg{position:absolute;pointer-events:none;left:-20%;top:-90%;width:140%;height:280%;animation:sunRays 1.45s ease-in-out infinite}
+@keyframes sunRays{0%,100%{transform:scale(.98,.94)}50%{transform:scale(1.025,1.06)}}
 @media(prefers-reduced-motion:reduce){#thief svg{animation:none}}
 #prices button[data-food="pig"]{pointer-events:none}
 </style>
@@ -252,7 +251,7 @@ header button:hover,footer button:hover{background:transparent}
 <small id="privacy">今日名录公开昵称、造型、今日工钱和吃盘数。</small>
 </form></dialog>
 <div id=picker hidden></div><button id=spot hidden></button><div id="dine" hidden>
- <div id="prices"></div><button id="thief" hidden><svg aria-hidden="true" viewBox="0 0 52 56" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"><path d="M26 12Q27 27 39 28Q27 30 25 44Q24 31 13 29Q24 27 26 12Z" fill="#ffe59b"/><path d="M9 4Q10 12 16 13Q10 14 9 21Q8 14 2 13Q8 12 9 4Z" fill="#fff1c2"/><path d="M36 16L41 6M13 41L6 48M37 39Q41 42 43 48M6 30L2 31"/></svg>没钱了...猪脚神偷！<svg aria-hidden="true" viewBox="0 0 52 56" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"><path d="M26 12Q27 27 39 28Q27 30 25 44Q24 31 13 29Q24 27 26 12Z" fill="#ffe59b"/><path d="M9 4Q10 12 16 13Q10 14 9 21Q8 14 2 13Q8 12 9 4Z" fill="#fff1c2"/><path d="M36 16L41 6M13 41L6 48M37 39Q41 42 43 48M6 30L2 31"/></svg></button>
+ <div id="prices"></div><button id="thief" hidden><svg aria-hidden="true" viewBox="0 0 264 110" preserveAspectRatio="none" fill="none" stroke="#495acd" stroke-width="1.65" stroke-linecap="round"><path d="M28 54Q17 53 5 54 M34 42L17 34 M51 32Q43 25 37 18 M75 27L68 14 M101 23Q99 15 97 6 M131 22L132 10 M160 22Q162 14 165 5 M189 25L196 13 M214 31Q221 24 229 17 M231 40L247 32 M236 54Q248 53 259 54 M231 67L248 75 M214 77Q220 84 229 91 M191 83L198 96 M161 86L165 104 M133 88L132 100 M103 87Q101 95 98 104 M75 84L68 96 M52 78Q46 85 36 92 M34 67L17 74"/></svg>没钱了...猪脚神偷！</button>
  <aside><div id="bill"></div><div id="history"></div></aside>
  <button id="pour">倒酱油</button><button id="eat"></button>
 </div>
